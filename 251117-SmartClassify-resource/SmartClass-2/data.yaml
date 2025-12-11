@@ -1,0 +1,15 @@
+names:
+- candle
+- frame
+- speaker
+- tissue box
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: smartclass-a2dsz
+  url: https://universe.roboflow.com/trashcarobjectdetection/smartclass-a2dsz/dataset/2
+  version: 2
+  workspace: trashcarobjectdetection
+test: ../test/images
+train: ../train/images
+val: ../valid/images

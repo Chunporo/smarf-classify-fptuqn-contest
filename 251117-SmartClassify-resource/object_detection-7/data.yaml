@@ -1,0 +1,15 @@
+names:
+- candle
+- frame
+- speaker
+- tissue box
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: object_detection-nz3dg
+  url: https://universe.roboflow.com/autocar-yk3jf/object_detection-nz3dg/dataset/7
+  version: 7
+  workspace: autocar-yk3jf
+# test: /home/yui/Documents/FPTU/smartclassify/251117-SmartClassify-resource/object_detection-7/test/images
+train: /home/yui/Documents/FPTU/smartclassify/251117-SmartClassify-resource/object_detection-7/train/images
+val: /home/yui/Documents/FPTU/smartclassify/251117-SmartClassify-resource/object_detection-7/valid/images
